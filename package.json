@@ -3,25 +3,29 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "aws-amplify": "^3.3.1",
-    "aws-amplify-react": "^4.2.5",
-    "aws-appsync": "^4.0.1",
-    "aws-appsync-react": "^4.0.1",
-    "react": "^16.5.2",
-    "react-dom": "^16.5.2",
-    "react-scripts": "3.4.3",
-    "apollo-client": "^2.4.2",
-    "graphql-tag": "^2.10.0",
-    "react-apollo": "^2.2.4",
-    "semantic-ui-css": "^2.4.1",
-    "semantic-ui-react": "^0.82.5",
-    "uuid": "^3.3.2"
+    "@aws-amplify/ui-react": "^6.5.5",
+    "aws-amplify": "^6.6.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-scripts": "5.0.1",
+    "semantic-ui-css": "^2.5.0",
+    "semantic-ui-react": "^2.1.5",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@aws-amplify/backend": "^1.4.0",
+    "@aws-amplify/backend-cli": "^1.2.9",
+    "aws-cdk-lib": "^2.158.0",
+    "constructs": "^10.3.0",
+    "typescript": "^5.5.4"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "sandbox": "ampx sandbox",
+    "sandbox:delete": "ampx sandbox delete"
   },
   "browserslist": [
     ">0.2%",

@@ -2,7 +2,6 @@
 aws-info.json
 project-info.json
 aws-exports.js
-amplify
 .amplifyrc
 
 
@@ -102,3 +101,7 @@ amplify-build-config.json
 amplify-gradle-config.json
 amplifytools.xcconfig
 .DS_Store
+
+# Amplify Gen 2
+amplify_outputs.json
+.amplify/
